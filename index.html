@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Nos Casamos!</title>
+    <style>
+        body { 
+            font-family: 'Georgia', serif; text-align: center; 
+            background-color: #fcf9f2; color: #333; padding: 50px 20px; 
+        }
+        .container { 
+            max-width: 500px; margin: auto; background: white; 
+            padding: 40px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+        }
+        h1 { color: #d4af37; margin-bottom: 5px; }
+        .fecha { font-size: 18px; color: #777; margin-bottom: 30px; }
+        input, select, button { 
+            width: 100%; padding: 14px; margin-bottom: 15px; 
+            border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box; font-size: 16px; 
+        }
+        button { 
+            background-color: #d4af37; color: white; border: none; 
+            cursor: pointer; font-weight: bold; font-size: 18px; margin-top: 10px;
+        }
+        button:hover { background-color: #b5952f; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>María y Juan</h1>
+    <p class="fecha">15 de Diciembre de 2026</p>
+    <p>¡Nos encantaría que nos acompañes en nuestro gran día!</p>
+    
+    <!-- REEMPLAZA ESTE CORREO POR EL TUYO -->
+    <form action="https://formsubmit.co/briant311295@gmail.com" method="POST">
+        
+        <!-- Configuraciones ocultas para mejorar el formulario -->
+        <input type="hidden" name="_subject" value="¡Nueva confirmación de boda!">
+        <input type="hidden" name="_captcha" value="false">
+
+        <input type="text" name="Nombre" placeholder="Tu Nombre y Apellido" required>
+        
+        <select name="Asistencia" required>
+            <option value="" disabled selected>¿Asistirás?</option>
+            <option value="Sí, allí estaré">Sí, ¡allí estaré!</option>
+            <option value="No podré asistir">No, lamentablemente no podré</option>
+        </select>
+
+        <input type="number" name="Acompañantes" placeholder="Número de acompañantes (ej. 0, 1, 2)" min="0" max="5" required>
+        
+        <input type="text" name="Alergias" placeholder="Alergias o restricciones alimentarias (Opcional)">
+        
+        <button type="submit">Confirmar Asistencia</button>
+    </form>
+</div>
+
+</body>
+</html>
